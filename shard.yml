@@ -1,0 +1,10 @@
+name: ara3310
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Prime Numbers Explorer — explores prime numbers term by term: nth term, running sum, average and what comes next (ARA 3310, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3310:
+    main: src/main.cr
